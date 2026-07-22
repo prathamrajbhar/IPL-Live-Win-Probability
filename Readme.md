@@ -86,16 +86,6 @@ Three gradient boosting models were benchmarked during evaluation:
 > [!NOTE]
 > The saved model `models/xgboost_pipeline.pkl` is an **`sklearn.pipeline.Pipeline`** containing preprocessors (Categorical Encoders/Transformers) and the trained XGBoost estimator.
 
-### 📈 Model Evaluation & Dynamics Visualizations
-
-![Model Benchmark Comparison](assets/model_comparison.png)
-
-*Figure 1: Performance metrics comparison across candidate models showing XGBoost leading in ROC-AUC (0.8639) and overall accuracy (79.02%).*
-
-![Live Win Probability Trajectory](assets/live_win_probability_trajectory.png)
-
-*Figure 2: Simulated live ball-by-ball win probability trajectory showing dynamic updates during a second innings run-chase.*
-
 ---
 
 ## 🛠️ Installation
