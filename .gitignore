@@ -10,11 +10,6 @@ raw/
 processed/*.csv
 processed/*.parquet
 
-# Model artifacts (large binary models)
-models/*.pkl
-models/*.joblib
-models/*.onnx
-
 # Jupyter Notebook Checkpoints & temporary output
 .ipynb_checkpoints/
 notebook/.ipynb_checkpoints/

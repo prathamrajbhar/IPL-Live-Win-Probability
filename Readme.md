@@ -53,6 +53,13 @@ ipl-win-probability/
 - **Granularity**: Ball-by-ball level features.
 - **Target Variable**: `batting_team_wins` (1 = Win, 0 = Loss).
 
+### 📥 Download Datasets & Pre-trained Models
+Since raw dataset files (`.csv`, `.parquet`) and trained model binary files (`.pkl`) exceed standard GitHub file size limits and are excluded via `.gitignore`, all dataset and model files are hosted on Google Drive:
+
+📂 **[Download Datasets & Models (Google Drive Folder)](https://drive.google.com/drive/folders/1XAPxYlCwCEVrfDyOzfM6B-8I87yJZ7um?usp=sharing)**
+
+> **Note**: After downloading, place the dataset files in the `processed/` directory and model files in the `models/` directory before running the notebooks.
+
 ---
 
 ## ⚙️ Feature Engineering Summary
@@ -68,7 +75,7 @@ The model uses 29 input features capturing state, run rate, momentum, and contex
 
 ## 🤖 Model Performance
 
-Three gradient boosting models were benchmarked:
+Three gradient boosting models were benchmarked during evaluation:
 
 | Model | Accuracy | ROC-AUC | PR-AUC | Log Loss |
 |:---|:---:|:---:|:---:|:---:|
@@ -78,6 +85,16 @@ Three gradient boosting models were benchmarked:
 
 > [!NOTE]
 > The saved model `models/xgboost_pipeline.pkl` is an **`sklearn.pipeline.Pipeline`** containing preprocessors (Categorical Encoders/Transformers) and the trained XGBoost estimator.
+
+### 📈 Model Evaluation & Dynamics Visualizations
+
+![Model Benchmark Comparison](assets/model_comparison.png)
+
+*Figure 1: Performance metrics comparison across candidate models showing XGBoost leading in ROC-AUC (0.8639) and overall accuracy (79.02%).*
+
+![Live Win Probability Trajectory](assets/live_win_probability_trajectory.png)
+
+*Figure 2: Simulated live ball-by-ball win probability trajectory showing dynamic updates during a second innings run-chase.*
 
 ---
 
