@@ -1,0 +1,27 @@
+# Environment & Virtual Virtualenvs
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Data files (large datasets & dynamic outputs)
+raw/
+processed/*.csv
+processed/*.parquet
+
+# Model artifacts (large binary models)
+models/*.pkl
+models/*.joblib
+models/*.onnx
+
+# Jupyter Notebook Checkpoints & temporary output
+.ipynb_checkpoints/
+notebook/.ipynb_checkpoints/
+notebook/catboost_info/
+catboost_info/
+
+# System & IDE
+.DS_Store
+.vscode/
+.idea/
